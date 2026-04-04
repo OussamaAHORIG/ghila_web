@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+build/
+dist/
+*.sst
+*.dll
+*.zip
+*.mp4
+.env
